@@ -1,0 +1,23 @@
+@font-face 
+{
+    font-family: FjallaOne;
+    src: url('FjallaOne-Regular.ttf');
+}
+
+@font-face 
+{
+    font-family: IBMPlexSans-Thin;
+    src: url('IBMPlexSans-Thin.ttf');
+}
+
+@font-face 
+{
+    font-family: Khand-Light;
+    src: url('Khand-Light.ttf');
+}
+
+@font-face 
+{
+    font-family: Khand-Bold;
+    src: url('Khand-Bold.ttf');
+}

@@ -1,0 +1,80 @@
+
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>foodsite</title>
+    <link href="bootstrap-5.3.2-dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="homestylesheet.css">
+    <link rel="stylesheet" href="https://cdn.jsdeliver.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+  <style>
+    body {
+  background-image: url('images/delibg.jpg');
+  background-size: cover;
+  background-repeat: both;
+}
+.card {
+            height: 400px;
+            margin: 15%;
+            padding: 15px;
+            border: 1px solid;
+        }
+
+        .card img {
+            max-width: 100%;
+            height: auto;
+            object-fit: cover;
+        }
+
+    </style>
+  </head>
+  <body >
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
+      <div class="container-fluid" id="head">
+        <a class="navbar-brand" href="#"><img src="images/logonew.png" alt="" height="25" width="90px" ></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon" href="#head"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+                 
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+ <!--closed navbar-->
+
+ <div class="container-fluid .bg-dark-subtle" id="Location" >
+ 
+    <div class="card mb-3 mx-auto" style="max-width: 70%;">
+        <div class="row g-0">
+          <div class="col-md-4">
+            <img src="images/delivery.png" class="img-fluid rounded-start" alt="..."   style= "padding: 20px;">
+          </div>
+          <div class="col-md-8">
+            <div class="card-body">
+              <h5 class="card-title">Free Delivary</h5>
+              <p class="card-text">vcart provides fast and free delivary of your products. And also checks weather the delivered product damaged or not .We ensures our customer satisfaction .our site does not add any delivary charges</p>
+              <p class="card-text"><small class="text-body-secondary">To go to home page</small></p>
+              <button type="button" class="btn btn-warning" onclick="window.location.href = 'home.html'">Home</button>
+            </div>
+          </div>
+        </div>
+      </div>
+ </div>
+
+ <script src="bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js" ></script>
+ <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+
+</body>
+</html>
