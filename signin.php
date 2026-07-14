@@ -72,7 +72,10 @@ exit();
         <input type="hidden" name="password_error" value="">
         <br><br>
         <input type="submit" name="submit" value="LogIn" >
-        <a style="margin-left:135px" href="adminsign.php">ADMIN?</a>
+        <div style="display: flex; justify-content: space-between; margin-top: 10px; font-size: 14px;">
+            <a href="index.php" style="color: #ffc107; text-decoration: none;">Already have an account? Login</a>
+            <a href="adminsign.php" style="color: #ffc107; text-decoration: none;">ADMIN?</a>
+        </div>
       </form>
     </div>
     <script src="bootstrap-5.3.2-dist/js/bootstrap.bundle.min.js" ></script>
